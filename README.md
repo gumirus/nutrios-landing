@@ -64,3 +64,35 @@ src/
 5. **Ссылки футера** — заглушки `href="#"`.
 6. **Тёмной темы нет** — в этой итерации не требуется.
 7. **Запрещённые §9 слова** встречаются в дословных текстах §3.1/§3.7/§3.8 («Не диета», «лечебные диеты», «похудение», «лечение», «диагнозы»). Это конфликт спеки, требует решения на приёмке.
+
+## Публикация
+
+Сайт: https://nutrios-landing-topaz.vercel.app/
+Репозиторий: https://github.com/gumirus/nutrios-landing
+
+Деплой автоматический: пуш в ветку `main` -> Vercel собирает `npm run build` -> сайт обновляется.
+База сборки на Vercel корневая (`/`), переменную `VITE_BASE` там не задавать.
+Локально база по умолчанию тоже `/`; переменная нужна только если собирать для подпапки.
+
+## Аналитика (не подключена — нужен аккаунт)
+
+Готовых сниппетов два, оба ставятся одной строкой в `index.html` перед `</body>`.
+
+**GoatCounter** (бесплатно для некоммерческих, без куки):
+```
+<script data-goatcounter="https://<ваш-поддомен>.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+```
+
+**Яндекс Метрика** (бесплатно, счётчик создаётся в личном кабинете):
+```
+<script>
+  (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+  m[i].l=1*new Date(); for (var j=0;j<document.scripts.length;j++) {if (document.scripts[j].src===r) {return;}}
+  k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+  (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+  ym(<НОМЕР_СЧЁТЧИКА>,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true});
+</script>
+```
+
+После вставки: пересобрать с `VITE_BASE`, выложить `dist/` в `gh-pages`, проверить в панели счётчика, что визит пришёл.

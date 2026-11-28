@@ -22,7 +22,7 @@ const steps = [
 export default function HowItWorks() {
   return (
     <Section id="how" title="Как это работает">
-      <ol className="steps">
+      <ol className="steps" role="list">
         {steps.map((step, index) => (
           <li className="step" key={step.title}>
             <span className="step__num" aria-hidden="true">
