@@ -1,0 +1,41 @@
+:root {
+  /* Цвета — из SPEC раздел 5, менять только вместе с пересчётом контраста */
+  --color-bg: #f7f8f6;
+  --color-surface: #ffffff;
+  --color-text: #14181a;
+  --color-muted: #5c6b70;
+  --color-border: #e2e6e4;
+  --color-accent: #1f7a5a;
+  --color-accent-2: #a85a24;
+
+  /* Радиусы */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  /* Шкала отступов */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Тени */
+  --shadow-card: 0 1px 2px rgba(20, 24, 26, 0.04), 0 8px 24px rgba(20, 24, 26, 0.06);
+
+  /* Типографика и сетка */
+  --font-sans: -apple-system, 'Segoe UI', system-ui, sans-serif;
+  --container-max: 1180px;
+  --gutter: var(--space-5);
+  --section-gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: var(--space-7);
+    --section-gap: 96px;
+  }
+}
